@@ -7,4 +7,4 @@ Your company wants to host a simple website that must:
 -> Run on multiple EC2 instances
 -> Automatically recover from instance failures
 -> Scale when traffic increases
--> Store application logs in S3
+-> Store application logs in s3
